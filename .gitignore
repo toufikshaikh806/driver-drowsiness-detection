@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Secret files
+secrets.json
+last_login.json
+
+# Logs
+output.log
+PyWhatKit_DB.txt
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db

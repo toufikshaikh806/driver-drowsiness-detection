@@ -1,0 +1,10 @@
+opencv-python
+Pillow
+mediapipe
+pygame
+pyttsx3
+numpy
+requests
+customtkinter
+twilio
+winsdk
